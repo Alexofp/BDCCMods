@@ -3124,19 +3124,6 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BatsMoreFrequentInteractions.zip"
 	},
 	{
-		"id": "winters_expanded_penises",
-		"name": "Winters Expanded Penises",
-		"description": "CREDIT: Selinoccino designed automatic compatibility patches for both BallsExtra & Hypertus in addition to the mod options. @Thermal Dragon designed the new sheath assets\nDEPENDENCIES: Winters Core Module &  Rodent Utilities\nDESCRIPTION: This mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod.Expands the list of available penises in character select. Includes mod options for disabling penises to customise whats available.\nCOMPATIBILITY: BallsExtra, Hypertus\nThis mod replaces all my other penis mods and should not be ran alongside them.\nCHANGELOG: Added new ovipositor and fixed skins\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
-		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersExpandedPenises.png",
-		"author": "Avery Winters, Selinoccino",
-		"modversion": "1.5",
-		"gameversion": "*",
-		"reqs": ["winters_core_module", "rodent_utils"],
-		"categories": ["Bodyparts"],
-		"delete": ["WintersExpandedPenises"],
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersExpandedPenises1.5.zip"
-	},
-	{
 		"name": "Anons Base Species Expansion",
 		"description": "CREDIT: Code Improvements: Selinoccino, Assets: Anon\nDEPENDENCIES: Winters Core Module\nDESCRIPTION: A collection of bodyparts intended to expand the variety of looks for base species including sabertooths for canines and felines, jackal parts, hyena parts and the combination of equines and dragons plus!\nCHANGELOG: Added Clawless Digilegs\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
 		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersExpandedBaseSpecies.png",
@@ -3159,6 +3146,19 @@
 		"reqs": ["rodent_utils"],
 		"delete": ["WintersCoreModuleV"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersCoreModuleV2.1.5.zip"
+	},
+	{
+		"id": "winters_expanded_penises",
+		"name": "Winters Expanded Penises",
+		"description": "CREDIT: Selinoccino designed automatic compatibility patches for both BallsExtra & Hypertus in addition to the mod options. @Thermal Dragon designed the new sheath assets\nDEPENDENCIES: Winters Core Module &  Rodent Utilities\nDESCRIPTION: This mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod.Expands the list of available penises in character select. Includes mod options for disabling penises to customise whats available.\nCOMPATIBILITY: BallsExtra, Hypertus\nThis mod replaces all my other penis mods and should not be ran alongside them.\nCHANGELOG: Fixed TaperedOvi, updated preview pic uploaded more tweakes from Thermal\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
+		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersExpandedPenises.png",
+		"author": "Avery Winters, Selinoccino",
+		"modversion": "1.6",
+		"gameversion": "*",
+		"reqs": ["winters_core_module", "rodent_utils"],
+		"categories": ["Bodyparts"],
+		"delete": ["WintersExpandedPenises"],
+		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersExpandedPenises1.6.zip"
 	}
 	]
 }
