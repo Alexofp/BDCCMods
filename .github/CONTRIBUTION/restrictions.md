@@ -4,7 +4,7 @@ These are applied on December 1st, 2026 but will be enforced from 2027 onwards.
 
 ## You must not post the mod/datapack on to discord server or mod browser if it has the following features but not limited to:
 1. Having the majority\* or in upper percentile of your functions implemented by LLM(s).
-2. AI/Stable Diffusion/Image generation models generated images that are on Doll Viewport, `CharactersArtworkPanel`, `UITextbox`, `SkillsUI`, `PlayerPanel`, and `ContentBoard`.
+2. AI/Stable Diffusion/Image generation models generated images.
 3. Having the majority\* in upper percentile of your story and/or text written by LLM(s). Even in documentation. Discounting translation from human written.
 4. Having bad or unreviewed code \* \*\*\*.
 
@@ -12,11 +12,10 @@ These are applied on December 1st, 2026 but will be enforced from 2027 onwards.
 1. Look up functions/documentation\*\* in the both public git repository (https://github.com/Alexofp/BDCC) and it's wiki (https://github.com/Alexofp/BDCC/wiki/).
 2. Follow the AGENTS.md provided next to this document.
 3. Translation.
-4. If you includes AI generated images; **You must make a `disclosure.txt` text file at the root of mod file (.zip/.pck)** and put all the path of the image relative to the root of zip/PCK and include information like what model you use it to generate, timestamp when it is used to generate, and what is it used for.
-5. If your mod contain text that is visible to the end user, you must additionally put up comment either next to or above the text in the source file to indicate that part of the text or whole is LLM generated.
-6. Filler conversation between characters are allowed\*.
-7. If LLM/any machine learning model that trained on public data touches any file that **can't be commented**, they must also be included in `disclosure.txt` text file at the root of mod file (.zip/.pck) and put all the path of files that machine model touched relative to root of zip/PCK and include information like what model you use it to generate, timestamp when it is used to generate, and what is it used for.
-8. Keep log of all AI usages that is involved in the making of your project inside `disclosureLog.txt` with ISO timestamp and brief description on what it is used for.
+4. If your mod contain text that is visible to the end user, you must additionally put up comment either next to or above the text in the source file to indicate that part of the text or whole is LLM generated.
+5. Filler conversation between characters are allowed\*.
+6. If LLM/any machine learning model that trained on public data touches any file that **can't be commented**, they must also be included in `disclosure.txt` text file at the root of mod file (.zip/.pck) and put all the path of files that machine model touched relative to root of zip/PCK and include information like what model you use it to generate, timestamp when it is used to generate, and what is it used for.
+7. Keep log of all AI usages that is involved in the making of your project inside `disclosureLog.txt` with ISO timestamp and brief description on what it is used for.
 
 ## Additional information to make moderator considers keeping your mod
 
