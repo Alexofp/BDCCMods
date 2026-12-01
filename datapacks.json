@@ -3895,30 +3895,6 @@
 			]
 		},
 		{
-			"id": "starsmisccharacters",
-			"name": "Starhorders Miscellaneous Characters",
-			"author": "Starhorder",
-			"version": "1.4",
-			"description": "Characters that didn't quite make the cut for my character pack, sadly. (or thankfully, you ARE getting these ones MUCH sooner.)",
-			"contains": "Contains: 5 characters",
-			"download": "datapacks/starsmisccharacters.res",
-			"lastedit": 1767502307,
-			"filesize": 30241,
-			"requiredDatapacks": [
-
-			],
-			"reqDatapackToName": {
-
-			},
-			"requiredMods": [
-				"AnonsBaseSpeciesExpansionV1.2.zip",
-				"AnimalPussies_v3.0.zip",
-				"SongsHoofySpecies_v0.9.3fix3.zip",
-				"WintersFluffyBodypartsV1.8.zip"
-			],
-			"preview": "datapack_previews/starsmisccharacters.png"
-		},
-		{
 			"id": "Neera",
 			"name": "NeeraWuff",
 			"author": "NeeraWuff",
@@ -4517,31 +4493,6 @@
 			"preview": "datapack_previews/LeetosCharacterPack.png"
 		},
 		{
-			"id": "starhordersdatapack",
-			"name": "StarHorders Character Pack",
-			"author": "StarHorder",
-			"version": "0.3.3",
-			"description": "\n\n-# :RED: Tara; meandom rabbit woman\n-# :ORANGE: Mickey; Thieving himbo gshepard\n-# :PURPLE: Eoinm: The Mutt.\n-# :PURPLE: Kal, Blessed by the Cerv, Daughter of Ful.: hyper endowed Vixe person.\n-# :GREEN: Diana: dummy thicc arctic fox(?) milf. \n-# :GREEN: Lannie Rae: Bootied Dalmatian\n-# :BLUE: Alexia: chromed up seccie\n-# :YELLOW: Danielle Slattery: Snobby Vixe Woman\n-# :YELLOW: Lyra: glittery Skunk engie\n\n-# The Callbox is a scene that enables the usage of the sexEngine with characters you typically wouldn't have such freedom with. certain characters will require you to progress through their story to \"get their number\". Play the fucking game.\n\nWhat's new?\n-# Updated to Winters Fluffy Bodyparts 2.3",
-			"contains": "Contains: 9 characters, 7 scenes",
-			"download": "datapacks/starhordersdatapack.res",
-			"lastedit": 1786254060,
-			"filesize": 3129677,
-			"requiredDatapacks": [
-
-			],
-			"reqDatapackToName": {
-
-			},
-			"requiredMods": [
-				"Rabbit_Species.zip",
-				"FoxLib",
-				"EirasTrashSpeciesV1.3.zip",
-				"MoldyBodypartExpansion.zip",
-				"WintersFluffyBodypartsV2.3.zip"
-			],
-			"preview": "datapack_previews/starhordersdatapack.png"
-		},
-		{
 			"id": "AstrosWIPCharacterPack",
 			"name": "Astro's WIP Character Pack",
 			"author": "Astro",
@@ -4836,6 +4787,58 @@
 				"FoxedBDCC_v0.1.0.zip",
 				"FoxLib"
 			]
+		},
+		{
+			"id": "starhordersdatapack",
+			"name": "StarHorders Character Pack",
+			"author": "StarHorder",
+			"version": "0.3.5",
+			"description": "\n\n-# :RED: Tara; meandom rabbit woman\n-# :ORANGE: Mickey; Thieving himbo gshepard\n-# :PURPLE: Eoinm: The Mutt.\n-# :PURPLE: Kal, Blessed by the Cerv, Daughter of Ful.: hyper endowed Vixe person.\n-# :GREEN: Diana: dummy thicc arctic fox(?) milf. \n-# :GREEN: Lannie Rae: Bootied Dalmatian\n-# :BLUE: Alexia: chromed up seccie\n-# :YELLOW: Danielle Slattery: Snobby Vixe Woman\n-# :YELLOW: Lyra: glittery Skunk engie\n\n-# The Callbox is a scene that enables the usage of the sexEngine with characters you typically wouldn't have such freedom with. certain characters will require you to progress through their story to \"get their number\". Play the fucking game.\n\nWhat's new?\n-# Tested and updated for modern versions\n-# added kait to callbox finally",
+			"contains": "Contains: 9 characters, 7 scenes",
+			"download": "datapacks/starhordersdatapack.res",
+			"lastedit": 1796108924,
+			"filesize": 3121218,
+			"requiredDatapacks": [
+
+			],
+			"reqDatapackToName": {
+
+			},
+			"requiredMods": [
+				"FoxLib",
+				"WintersCoreModuleV2.2.zip",
+				"WintersExpandedPenises1.6.zip",
+				"WintersExpandedBaseSpeciesV1.7.zip",
+				"EirasTrashSpeciesV1.4.2.zip"
+			],
+			"preview": "datapack_previews/starhordersdatapack.png"
+		},
+		{
+			"id": "starsmisccharacters",
+			"name": "Starhorders Miscellaneous Characters",
+			"author": "Starhorder",
+			"version": "1.4.1",
+			"description": "Characters that didn't quite make the cut for my character pack, sadly.\n-# updated dependencies, \n-# new characters: Calico the cat, Kiinteetrchekan the wtf",
+			"contains": "Contains: 7 characters",
+			"download": "datapacks/starsmisccharacters.res",
+			"lastedit": 1796108933,
+			"filesize": 39373,
+			"requiredDatapacks": [
+
+			],
+			"reqDatapackToName": {
+
+			},
+			"requiredMods": [
+				"WintersExpandedPenises1.6.zip",
+				"WintersCoreModuleV2.2.zip",
+				"EirasTrashSpeciesV1.4.2.zip",
+				"WintersExpandedBaseSpeciesV1.7.zip",
+				"WintersFluffyBodypartsV2.6.zip",
+				"WintersBreastExpansionV1.4.zip",
+				"SugerrSpeciesPackV1.6.zip"
+			],
+			"preview": "datapack_previews/starsmisccharacters.png"
 		}
 	]
 }
