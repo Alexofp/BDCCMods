@@ -13,6 +13,8 @@ A repository to host mods and datapacks to be used in the in-game mod/datapack b
 
 # Contributing
 
+If you are submitting mods/datapack that contain AI/LLM/Stable Diffusion/machine learning output; you must read, agree, and follow [restrictions.md](./.github\CONTRIBUTION\restrictions.md).
+
 You can submit mods/datapack via issues if you don't have access to discord or you could make a pull request.
 
 Fork this repository, make changes, submit pull request.  
