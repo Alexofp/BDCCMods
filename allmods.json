@@ -2170,15 +2170,6 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/FluffyFix.zip"
 	},
 	{
-		"name": "ClothingRevamp",
-		"description": "The actions to displace clothes such as 'open shirt' can now be applied by selecting a worn item in the inventory screen. This applies to all uniforms & underwear (that you can get without cheats). Each action has new visuals to go along with it. Clothing items which share textures - like 'sporty' items - have been given their own appearance (e.g. stripes), to better distinguish them.\n\nUpdated for v0.3.0+ compatibility - base game now includes option to select a certain clothing piece in undress actions. This may be redundant with ClothingRevamp undress actions, but it will still work either way.",
-		"author": "bringlebangul",
-		"categories": ["Items"],
-		"modversion": "1.51",
-		"gameversion": "*",
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/ClothingRevamp.zip"
-	},
-	{
 		"name": "Piercings Mod",
 		"description": "Adds customizable piercings for player character and NPCs, sold in medical vendomat. You can buy face, nipple and penis piercings. You can customise what specific parts of the set you want to see on your character. They're dyeable too. Over 360 models in total!\n\nCurrently supports following mods: \nAlendiSpecies v1.3, Anons Skulldog Species, Anons Base Species Expansion v1.2, Eiras Trash Species v1.3, More Dragon Penis v1.0, Scaile Expansion v2.1, Sergal Species v0.9., SongsVanillaParts v1.4.5, Sugerør's Character Parts v1.3.\n\nFor yet unsupported species game chooses random model upon equipping - so you could possibly try to make some of them fit.\n\nChangelog: \n• Added nipple piercings! Three variants: barbell, ring and big ring. You can pick one at a time.\n• Added penis piercings! Only frenum ladder type of piercings for now. Compatible with base game and all of the penises in supported mods, as well for AlendiSpecies (v1.3) and More Dragon Penis (v1.0) so far. \n• Fixed a bug where piercings wouldn't show in slave's inventory listing, thus couldn't have been removed.\n• Added 'Re-randomise' button for face and penis piercigns if the bodypart of the player character is not supported yet.\n• Randomised model for piercings should now persistent through the game loads.\n\n\nAcknowledgement:\nThanks to the amazing @Selinoccino for help with making the penis and nipple piercings work correctly!\n\n\n@ me on game's discord (mods-discussion channel or Noro's mods den thread) if you have any suggestions or find any bugs\n\n[url=https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/PiercingsMod.png]Click for Preview[/url]",
 		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/PiercingsMod.png",
@@ -2232,15 +2223,6 @@
 		"gameversion": "*",
 		"delete": ["AlendiSpecies"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/AlendiSpecies(WintersUpdate).zip"
-	},
-	{
-		"name": "ClippingBarrier",
-		"description": "Are you bothered by phalluses poking out in places where they shouldn't? ClippingBarrier projects an invisible wall of 'no penis' around the torso of your character, hiding any wayward dongs from view! Uses similar logic to 'NoPretendSex' and the method of overriding sex scenes, so credit to NatiM6! But sadly this mod is not compatible with that one. (note: in rare cases, the anti-schlong wall may also hide the right arm and right leg)\n\nCompatibility with other mods: This mod targets the base game Part3D.gd file, and overrides a large number of stagescene3D files. It applies an invisible mask with shader to any bodypart that ends in 'Body', and changes the render priority of first two meshes (penis texture and condom texture) of the Bodypart.Penis slot. Any modded bodyparts which obey this logic will be compatible.\n\n(any objects rendered after (behind) the mask become transparent, which sometimes includes the right arm and right leg.)\n\nKNOWN BUG: Will crash if strapons are involved, because it doesn't take up a body slot and I'm dumb\n\n1.0.1: Bugfix for strapons",
-		"author": "bringlebangul",
-		"categories": ["Visuals"],
-		"modversion": "1.0.1",
-		"gameversion": "0.3.2",
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/ClippingBarrier.zip"
 	},
 	{
 		"name": "FoxedBDCC",

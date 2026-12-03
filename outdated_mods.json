@@ -34,6 +34,12 @@
 		"ToiletSlaveMod.zip": {
 		},
 		"Bodydrugs.zip": {
+		},
+		"ClippingBarrier.zip": {
+			"since": "0.4.0",
+		},
+		"ClothingRevamp.zip": {
+			"since": "0.4.0",
 		}
 	}
 }
