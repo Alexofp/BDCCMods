@@ -3103,15 +3103,6 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BuyStarterPerksMod.zip"
 	},
 	{
-		"name": "Bat's More Frequent Interactions",
-		"description": "NPCs who are 'wandering,' 'hanging around,' or 'heading somewhere' will look around every 30 seconds instead of every minute, making them more likely to notice and approach the PC.\nNPCs are more likely to to approach the player when looking around.\nBehaves weirdly in larger prison sizes, recommend size 30 at most.\n\nAll added/updated code is my own. No LLM.\n\nChangelog 1.1: Wasn't super happy with how this was playing so I tweaked the NPC behaviour further. They should be significantly more proactive now. The code enabling this is kinda awful, and I want to mess with it further, but it's workable for now. Feedback appreciated if they seem too active/too passive.",
-		"author": "bat",
-		"categories": ["Gameplay"],
-		"modversion": "1.1",
-		"gameversion": "0.4.*",
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BatsMoreFrequentInteractions.zip"
-	},
-	{
 		"name": "Anons Base Species Expansion",
 		"description": "CREDIT: Code Improvements: Selinoccino, Assets: Anon\nDEPENDENCIES: Winters Core Module\nDESCRIPTION: A collection of bodyparts intended to expand the variety of looks for base species including sabertooths for canines and felines, jackal parts, hyena parts and the combination of equines and dragons plus!\nCHANGELOG: Added Clawless Digilegs\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
 		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersExpandedBaseSpecies.png",
@@ -3158,6 +3149,15 @@
 		"gameversion": "0.4.2",
 		"delete": ["HypnoTweaks"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/HypnoTweaks.zip"
+	},
+	{
+		"name": "Bat's More Frequent Interactions",
+		"description": "- NPCs who are 'wandering,' 'hanging around,' or 'heading somewhere' will look around every 30 seconds instead of every minute, making them more likely to notice and approach the PC.\n- NPCs are more likely to to approach the player when looking around.\n\nBehaves weirdly in larger prison sizes, recommend size 30 at most.\n\nAll added/updated code is my own. No LLM.\n\nChangelog 1.2: Refactored to have no direct file replacements. Should be less likely to brick on game update.",
+		"author": "bat",
+		"categories": ["Gameplay"],
+		"modversion": "1.2",
+		"gameversion": "0.4.*",
+		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BatsMoreFrequentInteractions.zip"
 	}
 	]
 }
