@@ -3013,18 +3013,6 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/SneakUpTease_v0.4.3.zip"
 	},
 	{
-		"ai": true,
-		"name": "WolffsHeightMod",
-		"description": "Introduces randomized character heights and fixes 3D floating/alignment issues across almost all animations by applying dynamic X and Y coordinate offsets.\n\nCo-developed with AI assistance primarily for advanced dynamic formula (for missmatched character sizes) and the logic algorithm, other stuff like the height ajustment tweaking was done by me manualy for each scene.\n\n-Adds 2 new shrink/growth (Bone-stretching and Bone-compressing) pills that you can find in the medical vendomat.\n-Adds 3 new sizes (4 total):Very short, Short, Default(normal) and Tall.\n-Adds randomised character sizes.\n-adds short info text upon usage of pills.\n-------------------------------\nUPDATE 0.9\n\n-Added two new NPC height settings via FoxLib: one resets all previously encountered NPC heights to 1.0 (normal/default height), and the second makes all newly encountered NPCs spawn at the default 1.0 height.\n-New and updated poses: tribalism, standing (girl dom), and straddle.\n-Fixed the misalignment when encountering the checkpoint guard (blowjob scene).\n\nNotes:\n-NEW im currently in the process of moving, so updates are very slow. Once i finish moving to should go mutch faster.\n-I was testing it with a 5th Very Tall size but at that big of a difference (between shortest and tallest) it was too mutch for characters to not clip during scenes so there will be only 4 sizes that i stated in the description.\n-No story scenes were tweeked or tested (expect missmatches until i get to it).\n-Currently the only way to make your or NPCs height/sizes different form the randomised heights applyed is by forcing or eating the new pills.\n-Would recommend to use InsertionBulges by xrob1 with this mod.",
-		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WolffsHeightMod.png",
-		"author": "Kristijan Wolff",
-		"categories": ["Visuals"],
-		"modversion": "0.9",
-		"gameversion": "0.4.*",
-		"delete": ["WolffsHeightMod"],
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WolffsHeightMod_v0.9.zip"
-	},
-	{
 		"name": "Eiras Trash Species",
 		"description": "CREDIT: Original Species by Anon and Fantos. Code by Avery Winters. New Raccoon Parts and Red Panda drawn by Moldy Tub. Project Lead kind of is Winter 'Eira \nDESCRIPTION: A compilation of several species many would consider trash enjoyers includes: Bat, Possum, Rat/Mouse, Raccoons, Squirrels, and a bonus RED PANDA!\nCOMPATIBILITY: WintersFluffyBodyparts, AnonsSheathedHumanPenis, Hypertus, RAT_BodypartArchetypes\nCHANGELOG: A quick fix for fluffy bat arms from Winters Fluffy Bodyparts (From Eira? le gasp)\nNOTE: @ Avery Winters for issues or feedback. They have a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for their time.\n\nNOTE: Adds archetypes handled by RAT_BodypartArchetypes",
 		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/EirasTrashSpecies.png",
@@ -3158,6 +3146,18 @@
 		"modversion": "0.2.0",
 		"gameversion": "0.4.*",
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/ScaleTweak.zip"
+	},
+	{
+		"ai": true,
+		"name": "WolffsHeightMod",
+		"description": "Introduces randomized character heights and fixes 3D floating/alignment issues across almost all animations by applying dynamic X and Y coordinate offsets.\n\nCo-developed with AI assistance primarily for advanced dynamic formula (for missmatched character sizes) and the logic algorithm, other stuff like the height ajustment tweaking was done by me manualy for each scene.\n\n-Adds 2 new shrink/growth (Bone-stretching and Bone-compressing) pills that you can find in the medical vendomat.\n-Adds 3+1 new sizes (4+1 total):Very short, Short, Default(normal) Tall and \"Very Tall\"(only via foxlib).\n-Adds randomised character sizes.\n-adds short info text upon usage of pills.\n--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\nUPDATE 0.9.1\n-fixed the sybian for both slaves and milking animations.\n-ajusted some healing and milking animations for Pc and Eliza (Dr,Quinn).\n-Added a new Extra tall height via Foxlib mod menu for those who want the extra height and dont care about the clipping.\n\nUPDATE 0.9.2\n-Re-Wrote the Foxlib to be mutch cleaner.\n-Added coments and brought it to the New AI rule's standard (i hope)\n\nNotes:\n-I was testing it with a 5th Very Tall size but at that big of a difference (between shortest and tallest) it was too mutch for characters to not clip during scenes so there will be only 4 sizes that i stated in the description, if you wish to have the very tall size you can enable it in the Foxlib modmenu.\n-small amount of story scenes were tweeked or tested (expect missmatches until i get to it).\n-Currently the only way to make your or NPCs height/sizes different form the randomised heights applyed is by forcing or eating the new pills.\n-Would recommend to use InsertionBulges by xrob1 with this mod.",
+		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WolffsHeightMod.png",
+		"author": "Kristijan Wolff",
+		"categories": ["Visuals"],
+		"modversion": "0.9.2",
+		"gameversion": "0.4.*",
+		"delete": ["WolffsHeightMod"],
+		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WolffsHeightMod.zip"
 	}
 	]
 }
