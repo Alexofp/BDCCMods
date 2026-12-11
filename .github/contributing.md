@@ -1,0 +1,1 @@
+please read the [../README.md](../README.md#Contributing) for now.
