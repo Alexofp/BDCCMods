@@ -2720,8 +2720,8 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/AnAppleADay_1.6.zip"
 	},
 	{
-		"id": "Rat's CraftingLib Reworked",
-		"name": "CraftingLibReworked",
+		"id": "CraftingLib Reworked",
+		"name": "Rat's CraftingLibReworked",
 		"description": "Requires RodentUtils.\n This mod, like all my mods, is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nA mod that adds a crafting system. Does nothing on its own.",
 		"author": "Selinoccino",
 		"categories": ["Library"],
