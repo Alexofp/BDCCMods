@@ -3081,30 +3081,6 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BuyStarterPerksMod.zip"
 	},
 	{
-		"name": "Anons Base Species Expansion",
-		"description": "CREDIT: Code Improvements: Selinoccino, Assets: Anon\nDEPENDENCIES: Winters Core Module\nDESCRIPTION: A collection of bodyparts intended to expand the variety of looks for base species including sabertooths for canines and felines, jackal parts, hyena parts and the combination of equines and dragons plus!\nCHANGELOG: Added Clawless Digilegs\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
-		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersExpandedBaseSpecies.png",
-		"author": "Avery Winters, Selinoccino, Anon",
-		"categories": ["Bodyparts"],
-		"modversion": "1.6",
-		"gameversion": "*",
-		"reqs": ["winters_core_module"],
-		"delete": ["WintersBaseSpeciesExpansionV", "WintersExpandedBaseSpeciesV"],
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersExpandedBaseSpeciesV1.7.zip"
-	},
-	{
-		"id": "winters_core_module",
-		"name": "Winters Core Module 2.2",
-		"description": "[i]DEPENDENCIES[/i]: RodentUtilities\n[i]COMPATIBILITY[/i]: Required for all Updated Winters Mods does nothing on its own.\n[i]CHANGELOG[/i]: Fixed a Mac related crash hopefully\n[i]DESCRIPTION[/i]: \nThis mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod. \n\nThis contains resources my mods need to refer to to run. Using a dependency helps reduce duplicated code and reduce file size and numbers of code lines required in all my other mods.\n\n[i]NOTES[/i]: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
-		"author": "Avery Winters, Selinoccino",
-		"categories": ["Library"],
-		"modversion": "2.2",
-		"gameversion": "*",
-		"reqs": ["rodent_utils"],
-		"delete": ["WintersCoreModuleV"],
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersCoreModuleV2.2.zip"
-	},
-	{
 		"id": "winters_expanded_penises",
 		"name": "Winters Expanded Penises",
 		"description": "CREDIT: Selinoccino designed automatic compatibility patches for both BallsExtra & Hypertus in addition to the mod options. @Thermal Dragon designed the new sheath assets\nDEPENDENCIES: Winters Core Module &  Rodent Utilities\nDESCRIPTION: This mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod.Expands the list of available penises in character select. Includes mod options for disabling penises to customise whats available.\nCOMPATIBILITY: BallsExtra, Hypertus\nThis mod replaces all my other penis mods and should not be ran alongside them.\nCHANGELOG: Fixed TaperedOvi, updated preview pic uploaded more tweakes from Thermal\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
@@ -3158,6 +3134,30 @@
 		"gameversion": "0.4.*",
 		"delete": ["WolffsHeightMod"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WolffsHeightMod.zip"
+	},
+	{
+		"name": "Anons Base Species Expansion",
+		"description": "CREDIT: Code Improvements: Selinoccino, Assets: Anon\nCOMPATIBILITY: N/A\nCHANGELOG: Fixed injured Jackal ears\nDESCRIPTION: \nThis mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod.\n\nA collection of bodyparts intended to expand the variety of looks for base species including sabertooths for canines and felines, jackal parts, hyena parts and the combination of equines and dragons plus. Base bodyparts now have options for clawed/clawless and buff ect.\n\nSelinoccino and I have set up bodypart variations into the attribute system. So when selecting the basegame body, arms or legs you will see a \"Change Current\" button that lets you select options for that bodypart.\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
+		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersExpandedBaseSpecies.png",
+		"author": "Avery Winters, Selinoccino, Anon",
+		"categories": ["Bodyparts"],
+		"modversion": "1.8.5",
+		"gameversion": "*",
+		"reqs": ["winters_core_module"],
+		"delete": ["WintersBaseSpeciesExpansionV", "WintersExpandedBaseSpeciesV"],
+		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersExpandedBaseSpeciesV1.8.5.zip"
+	},
+	{
+		"id": "winters_core_module",
+		"name": "Winters Core Module 2.3",
+		"description": "[i]DEPENDENCIES[/i]: RodentUtilities\n[i]COMPATIBILITY[/i]: Required for all Updated Winters Mods does nothing on its own.\n[i]CHANGELOG[/i]: Added dependency files for new ExpandedBase update\n[i]DESCRIPTION[/i]: \nThis mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod. \n\nThis contains resources my mods need to refer to to run. Using a dependency helps reduce duplicated code and reduce file size and numbers of code lines required in all my other mods.\n\n[i]NOTES[/i]: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
+		"author": "Avery Winters, Selinoccino",
+		"categories": ["Library"],
+		"modversion": "2.3",
+		"gameversion": "*",
+		"reqs": ["rodent_utils"],
+		"delete": ["WintersCoreModuleV"],
+		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersCoreModuleV2.3.zip"
 	}
 	]
 }
