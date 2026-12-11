@@ -1671,7 +1671,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/67Spanking.zip"
 	},
 	{
-		"name": "Random Inmate Number",
+		"name": "Rat's Random Inmate Number",
 		"description": "Your character will now have a random inmate number upon entering BDCC. Excludes canonically taken numbers by default. Works on existing games as well (hopefully), and causes no permanent damage to your savefile. Configurable with FoxLib, which isn't required.\n\n\ni made it so other mods can add their own characters' inmate numbers to the canon exclusion list, there's a text file with an example included in the mod\ni'm not sure i got all the canon numbers, so please tell me if i missed any (i only included rahi's)\ni made this just to cleanse the evil done by the... other mod\n\n[url=https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/RandomInmateNumber.png]Click for Preview[/url]",
 		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/RandomInmateNumber.png",
 		"author": "Selinoccino",
@@ -2142,7 +2142,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BiggerGangbangs.zip"
 	},
 	{
-		"id": "patternable_clothing",
+		"id": "Rat's patternable_clothing",
 		"name": "PatternableClothing",
 		"description": "Allows items to have more than one color channel. Does nothing on its own.\n\nOriginally part of MoldyBodypartExpansion.\n\n(didn't do any testing but it should still work, (badly-written) usage instructions in the scripts themselves)",
 		"author": "Selinoccino",
@@ -2162,7 +2162,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/HelpYourOwner.zip"
 	},
 	{
-		"name": "FluffyFix",
+		"name": "Rat's FluffyFix",
 		"description": "Small, one-time* use mod to try to fix saves using the old version of Winters Fluffy Bodyparts mod (before 2.3).\n\nBy default only affects dynamic NPCs (including datapack ones I think?), but it can be configured with FoxLib to affect the player and/or characters from other mods as well.\n\n*characters from other mods (and datapacks too I think?) don't save their bodyparts and will need the mod to be kept active until they're updated",
 		"author": "Selinoccino",
 		"modversion": "1.0",
@@ -2358,7 +2358,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersManeTweaks.zip"
 	},
 	{
-		"name": "GenericNpcPortraitsRewritten",
+		"name": "Rat's Generic Npc Portraits Rewritten",
 		"description": "A rewritten version of the generic portraits mod. Allows modders to make and define their own generic portraits for species.\n\nI don't own the images in this mod. This mod is provided as-is and can be freely modified and distributed. I don't want credit for any edits or future distributions. Do with it what you want.",
 		"author": "Selinoccino",
 		"categories": ["UI"],
@@ -2377,7 +2377,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/Chasitybeltmod_Permanent.zip"
 	},
 	{
-		"name": "RAT_Pickpocket",
+		"name": "Rat's Pickpocket",
 		"description": "Thank you to Avery Winters for providing help with design, balancing and writing, and Gray for writing the NPC dialogue!\n\nAdds a pickpocketing system, accessible when spying on NPCs.\nIncludes a skill and perk tree, effectiveness scaling with skill level, all hopefully balanced well enough.\n\nVersion 0.9.2:\n- Added WASD support\n- Fixed pickpocketing staff\n- Fixed pickpocketing cooldown\n\nFor feedback, bug reports, etc., ping me",
 		"author": "Selinoccino",
 		"categories": ["Gameplay"],
@@ -2445,18 +2445,6 @@
 		"gameversion": "*",
 		"reqs": ["foxlib"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BioSkillTreeMastery.zip"
-	},
-	{
-		"name": "Winters Equine Penises",
-		"description": "CREDIT: Code Improvements: Selinoccino\nDEPENDENCIES: Winters Core Module\nDESCRIPTION: A grouped mod for the various equine penis mods in a single file with skin support for almost all skins on each option.\nCOMPATABILITY: BallsExtra & Hypertus\nCHANGELOG: Restructured mod files and made it more efficient\nNOTE: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.\n\n[url=https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersEquinePenises.png]Click for Preview[/url]",
-		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersEquinePenises.png",
-		"author": "Avery Winters",
-		"categories": ["Bodyparts"],
-		"modversion": "1.6",
-		"gameversion": "*",
-		"reqs": ["winters_core_module"],
-		"delete": ["WintersEquinePenisesV"],
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersEquinePenisesV1.6.zip"
 	},
 	{
 		"name": "Milking Menu Reorganizer",
@@ -2722,7 +2710,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/SongsHoofySpecies_v0.9.7fix1WintersFix.zip"
 	},
 	{
-		"name": "An Apple A Day",
+		"name": "Rat's An Apple A Day",
 		"description": "This mod, like all my mods, is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nAdds an exciting new use for apples, in the form of using them to gain buffs (mostly a joke mod). Take an apple to Dr. Quinn to get started.\n\nVersion 1.6:\n- Updated license\n- Added back the ability to add homemade cream directly\n- Now compatible with CraftingLibReworked\n\nPlease tell me if you find any issues, and enjoy!",
 		"author": "Selinoccino",
 		"categories": ["Gameplay", "Meme"],
@@ -2732,7 +2720,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/AnAppleADay_1.6.zip"
 	},
 	{
-		"id": "crafting_lib_reworked",
+		"id": "Rat's CraftingLib Reworked",
 		"name": "CraftingLibReworked",
 		"description": "Requires RodentUtils.\n This mod, like all my mods, is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nA mod that adds a crafting system. Does nothing on its own.",
 		"author": "Selinoccino",
@@ -2743,7 +2731,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/CraftingLibReworked.zip"
 	},
 	{
-		"name": "CondomSabotage",
+		"name": "Rat's Condom Sabotage",
 		"description": "This mod, like all my mods, is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nAdds the ability to sabotage a used condom from your inventory, increasing the chance it breaks when used.\n\nVersion 1.0.2:\n- Updated license\n- Other changes and improvements; maybe fixes",
 		"author": "Selinoccino",
 		"modversion": "1.0.2",
@@ -2752,7 +2740,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/CondomSabotage.zip"
 	},
 	{
-		"name": "UwuSpeak",
+		"name": "Rat's Uwu Speak",
 		"description": "This mod, like all my mods, is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nAdds a starting perk that allows you to speak like those internet catfolk.\nConfigurable with RodentUtils (which isn't required), which can allow you to make NPCs and the player use UwuSpeak under some conditions, or change how UwuSpeak affects your speech.\n\nVersion 1.3.2:\n- Updated license\n- Other changes and improvements; maybe fixes\n\n[url=https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/UwuSpeak.png]Click for Preview[/url]",
 		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/UwuSpeak.png",
 		"author": "Selinoccino",
@@ -2774,7 +2762,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/GetAHaircut.zip"
 	},
 	{
-		"name": "PlayerPortrait",
+		"name": "Rat's Player Portrait",
 		"description": "This mod, like all my mods, is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nAllows you to add portraits for your player character, and overlays depending on pain, arousal and lust levels.\n\nFor instructions on how to use, see README.txt file inside the zip archive.\n\nCan be configured with RodentUtils.\n\nVersion 1.3.2:\n- Updated license\n- Other changes and improvements; maybe fixes\n\n[url=https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/PlayerPortrait.png]Click for Preview[/url]",
 		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/PlayerPortrait.png",
 		"author": "Selinoccino",
@@ -2798,7 +2786,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/RAT_Archetypes_v1.0.1.zip"
 	},
 	{
-		"name": "Encounter Premonition",
+		"name": "Rat's Encounter Premonition",
 		"description": "Updated November 6th 2026\n\nThis mod, like all my mods, is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nAllows you to:\n- Edit encounter settings when starting a new game\n- Save and load custom presets for them\n- Set a preset as default for starting new games\n\n(access from Me -> Encounters -> Edit presets)\n\nVersion 1.1.1:\n- Updated license\n- Other changes and improvements; maybe fixes",
 		"author": "Selinoccino",
 		"categories": ["Gameplay"],
@@ -2807,7 +2795,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/RAT_EncounterPremonition.zip"
 	},
 	{
-		"name": "RAT_DomEndurance",
+		"name": "Rat's Dom Endurance",
 		"description": "This mod, like all my mods, is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nCommissioned by Gray\n\nAllows doms in generic sex scenes to have more rounds with the player/other subs, based on their lust level. Adjustable via the \"Me\" menu.",
 		"author": "Selinoccino",
 		"categories": ["Gameplay"],
@@ -2845,7 +2833,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/DyeFree.zip"
 	},
 	{
-		"id": "rodent_utils",
+		"id": "Rat's Rodent Utilities",
 		"name": "RodentUtils",
 		"description": "Updated November 12th 2026\n\nThis mod is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nAdds some common functionality for most (some) Rat mods. Includes some basic mobile support.\n\nVersion 0.9.6:\n- Modified \"malicious\" (harmless) code disabling the mod as an act of protest against a double standard, to instead show a polite popup once\n- Fixed options\n\nthis and all my other mods will only be updated if they break and i feel like fixing them from now on",
 		"author": "Selinoccino",
@@ -3136,21 +3124,22 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WolffsHeightMod.zip"
 	},
 	{
-		"name": "Anons Base Species Expansion",
-		"description": "CREDIT: Code Improvements: Selinoccino, Assets: Anon\nCOMPATIBILITY: N/A\nCHANGELOG: Fixed injured Jackal ears\nDESCRIPTION: \nThis mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod.\n\nA collection of bodyparts intended to expand the variety of looks for base species including sabertooths for canines and felines, jackal parts, hyena parts and the combination of equines and dragons plus. Base bodyparts now have options for clawed/clawless and buff ect.\n\nSelinoccino and I have set up bodypart variations into the attribute system. So when selecting the basegame body, arms or legs you will see a \"Change Current\" button that lets you select options for that bodypart.\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
+
+		"name": "Winters Expanded Base Species",
+		"description": "REQUIREMENTS: \nThis mod depends on Winters Core Module (WintersCoreModule) made by Avery Winters to load all its bodyparts and options and Rat's Rodent Utilities (RodentUtils) made by Selinoccino to run mod options and other features. \n\nThis mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod. Additionally I do not consent to my work being fed to AI in any way and an Anti AI license has been included. \n\nCONTRIBUTIONS: \nSelinoccino is my Co-Author and has been critical in the creation of this mod. She has provided code help and advice throughout. This mod is made from a number of mods that were abandoned when 'Anon' left the community. Alot of the assets are from or based on those original mods. Additional art assets have been provided by TheOrb \n\nDESCRIPTION: \nWinters Base Species Expanded is a collection of bodyparts intended to add additional options to base species. Selinoccino and I have set up bodypart variations into the attribute system. So when selecting the basegame Body, Arms or Legs you will see a \"Change Current\" button that lets you select options for that bodypart. \n- Canines have parts for Jackals, Hyenas and Sabertooth Wolves. \n- Felines have a Sabertooth Cat. \n- Dragons have additional Heads, Horns and a Tail. \n- Equines have additional Heads. \n- Base Bodyparts have Buff, Clawed and Unclawed variants.\n\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
 		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersExpandedBaseSpecies.png",
-		"author": "Avery Winters, Selinoccino, Anon",
+		"author": "Avery Winters, Selinoccino"
 		"categories": ["Bodyparts"],
 		"modversion": "1.8.5",
 		"gameversion": "*",
-		"reqs": ["winters_core_module"],
+		"reqs": ["winters_core_module", "rodent_utils"],
 		"delete": ["WintersBaseSpeciesExpansionV", "WintersExpandedBaseSpeciesV"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersExpandedBaseSpeciesV1.8.5.zip"
 	},
 	{
 		"id": "winters_core_module",
 		"name": "Winters Core Module 2.3",
-		"description": "[i]DEPENDENCIES[/i]: RodentUtilities\n[i]COMPATIBILITY[/i]: Required for all Updated Winters Mods does nothing on its own.\n[i]CHANGELOG[/i]: Added dependency files for new ExpandedBase update\n[i]DESCRIPTION[/i]: \nThis mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod. \n\nThis contains resources my mods need to refer to to run. Using a dependency helps reduce duplicated code and reduce file size and numbers of code lines required in all my other mods.\n\n[i]NOTES[/i]: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
+		"description": "REQUIREMENTS: \nThis mod depends on Rat's Rodent Utilities (RodentUtils) made by Selinoccino to run mod options and other features. Additionally Winters Core Module (WintersCoreModule) is required for all other WintersModules as Core holds all the Custom Bodypart Slots/Inventory Slots as well as custom scripts and templates that my other mods depend on. \n\nThis mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod. Additionally I do not consent to my work being fed to AI in any way and an Anti AI license has been included. \n\nCONTRIBUTIONS: \nSelinoccino is my Co-Author and has been critical in the creation of this mod. She has provided code help and advice throughout and is directly responisble for the CodeGeneration scripts. \n\nDESCRIPTION: \nWinters Core Module is a modding library of resources and scripts that my other modules use to run. Mods frequently need similar files to operate, so anytime a script would need to be duplicated in two seperate mods it is stored in Winters Core Module instead and both mods can look here instead. This reduces code duplication and file sizes and helps make my other Modules more efficent.\n\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
 		"author": "Avery Winters, Selinoccino",
 		"categories": ["Library"],
 		"modversion": "2.3",
