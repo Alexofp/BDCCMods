@@ -2833,7 +2833,7 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/DyeFree.zip"
 	},
 	{
-		"id": "RodentUtils",
+		"id": "rodent_utils",
 		"name": "Rat's Rodent Utilities",
 		"description": "Updated November 12th 2026\n\nThis mod is 100% ratwritten with care; no LLMs were consulted or used in the creation of this mod.\n\nAdds some common functionality for most (some) Rat mods. Includes some basic mobile support.\n\nVersion 0.9.6:\n- Modified \"malicious\" (harmless) code disabling the mod as an act of protest against a double standard, to instead show a polite popup once\n- Fixed options\n\nthis and all my other mods will only be updated if they break and i feel like fixing them from now on",
 		"author": "Selinoccino",
