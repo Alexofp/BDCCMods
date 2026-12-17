@@ -3147,6 +3147,16 @@
 		"reqs": ["rodent_utils"],
 		"delete": ["WintersCoreModuleV"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersCoreModuleV2.3.zip"
+	},
+	{
+		"name": "AutoStash",
+		"description": "When checking your stash in your cell or lab, you have the option to dump all of your contraband into your stash",
+		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/AutoStash.png",
+		"author": "Tyrvyn",
+		"categories": ["QoL"],
+		"modversion": "1",
+		"gameversion": "0.4.*",
+		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/AutoStash.zip"
 	}
 	]
 }
