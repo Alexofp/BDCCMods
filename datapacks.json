@@ -4839,6 +4839,28 @@
 				"InsertionBulges_v4.0.zip"
 			],
 			"preview": "datapack_previews/YellowF.png"
+		},
+		{
+			"id": "emeraldsnakes",
+			"name": "The Emerald Serpent",
+			"author": "JokeMysterious/WolfStarArt",
+			"version": "1",
+			"description": "(Cw: Hypnosis, TF, obedience/punishments, cult-themes, PERMANENT BAD-END, petrafication)\n\nAdmist the walls of the BDCC, are an independent tribe of snakes that use unpopluated rooms of the BDCC as their new hunting grouds after their orginal planet was considered inhabitable. Nikasha, or the Goddess of Pleasure (or according to their culture, which is based on egyptian practices of worshipping a higher figure) is considered one of the few Emerald Serpent that take up that position of a higher figure. Nikasha and her subjects lurk, pretending to employees and inmates to hunt an unsustepcting person to add to Nkasha's ever growing harem of snakes.\n\nSo where do you come in? Simple.\n\nYou stumble upon one of the harem members who invites you to a \"secret\" meeting. Too hypnotized to care, you are inducted as the harem slut/slave. And even more...",
+			"contains": "Contains: 7 characters, 1 skin, 4 scenes, 1 quest",
+			"download": "datapacks/emeraldsnakes.res",
+			"lastedit": 1797924619,
+			"filesize": 1457081,
+			"requiredDatapacks": [
+				"sugerorsskinpack"
+			],
+			"reqDatapackToName": {
+				"sugerorsskinpack": "Sugerør's Skin Pack"
+			},
+			"requiredMods": [
+				"ScalieExpansionVer2.1.zip",
+				"MoreBDSMstuff.zip",
+				"FashionoftheEmeraldSerpent(WinterFix).zip"
+			]
 		}
 	]
 }
