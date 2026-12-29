@@ -3150,7 +3150,7 @@
 		"modversion": "1.0",
 		"gameversion": "*",
 		"reqs": ["winters_core_module", "rodent_utils"],
-		"delete": ["WintersExpandedAnalWombsV"],
+		"delete": ["WintersExpandedAnalWombsV","WintersNPCAnalWombV","NPCAnalWomb"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersExpandedAnalWombsV1.0.zip"
 	}
 	]
