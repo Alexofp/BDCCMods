@@ -651,15 +651,6 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/InconvenientShowers.zip"
 	},
 	{
-		"name": "NPC Anus Womb",
-		"description": "This adds a copy of the anus womb to the dynamic NPC generation so that approximately half the boys (any NPC without a vagina) and about a quarter of the girls (any NPC with a vagina) spawn with one\nNote: it shows up in character creation and I dont have time to fix it.\n\n[url=https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/NPCAnalWomb.png]Click for Preview[/url]",
-		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/NPCAnalWomb.png",
-		"author": "Avery Winters",
-		"modversion": "1.0",
-		"gameversion": "*",
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/NPCAnalWomb.zip"
-	},
-	{
 		"name": "Water Pistol",
 		"description": "A water gun - water not included\n\nAdds a new weapon that can store and shoot fluids.\nFunctionally, a Plastic Bottle with a multi-use Throw Condom attack.\n\nNew attack listed under Special when in combat.\n\nVisit/talk to the Nurse in the Nursery to get one for free.\n-- Randomly drops from defeated Nurses\n-- Randomly appears when you loot Medical Storage\n\n[url=https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WaterPistol.png]Click for Preview[/url]",
 		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WaterPistol.png",
@@ -1055,14 +1046,6 @@
 		"modversion": "1.2",
 		"gameversion": "*",
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BDCCDD.pck"
-	},
-	{
-		"name": "Winters NPC Anal Womb",
-		"description": "This adds the anus womb to the dynamic NPC generation so that any NPC without a vagina, and 30% of any NPC with a vagina will spawn with an Anus Womb\nCHANGELOG: Tweaked spawnrates to enable a fully breedable prison\nNOTE: Will only affect newly generated Dynamic NPC's",
-		"author": "Avery Winters",
-		"modversion": "1.2",
-		"gameversion": "*",
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersNPCAnalWombV1.2.zip"
 	},
 	{
 		"id": "keerifox_ConvictTagCuffs",
@@ -3157,6 +3140,18 @@
 		"gameversion": "0.4.*",
 		"delete": ["OralKnotting_v"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/OralKnotting_v1.2.zip"
+	},
+	{
+		"name": "Winters Expanded Anal Wombs 1.0",
+		"description": "REQUIREMENTS: \nThis mod depends on Winters Core Module (WintersCoreModule) made by Avery Winters to load all its bodyparts and options and Rat's Rodent Utilities (RodentUtils) made by Selinoccino to run mod options and other features. \n\nThis mod, like all my mods, is 100% written with care; no LLMs were consulted or used in the creation of this mod. Additionally I do not consent to my work being fed to AI in any way and an Anti AI license has been included. \n\nCONTRIBUTIONS: \nSelinoccino is my Co-Author and has been critical in the creation of this mod. She has provided code help and advice throughout and made the mod options. \n\nDESCRIPTION: \nMakes the Anal Womb spawn on Dynamic NPCs as they generate in the prison. Mod options allow tweaking of spawn chance based on gender. Default settings are set to allow a fully breedable prison.\n\nNOTES: @ me or make a thread if anything is broken.\nThere is a [url=https://ko-fi.com/averyshobbies]Kofi link[/url] if anyone wants to show financial appreciation for my time.",
+		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/WintersExpandedAnalWombs.png",
+		"author": "Avery Winters, Selinoccino",
+		"categories": ["Bodyparts"],
+		"modversion": "1.0",
+		"gameversion": "*",
+		"reqs": ["winters_core_module", "rodent_utils"],
+		"delete": ["WintersExpandedAnalWombsV","WintersNPCAnalWombV","NPCAnalWomb"],
+		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersExpandedAnalWombsV1.0.zip"
 	}
 	]
 }
