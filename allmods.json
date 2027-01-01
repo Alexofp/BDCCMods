@@ -2952,16 +2952,6 @@
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/IntimidateProst.zip"
 	},
 	{
-		"name": "BBMoreUniforms",
-		"description": "Replaces:MoreUniformsv7, ClothingRevamp\n\nDescription:\nThis mod ports MoreUniforms_v7 by Anon to game version 0.4.1, while also including some of the functions of the now-deprecated ClothingRevamp. MoreUniforms adds several BDSM harneses, some cow-print underwear, and three new inmate uniform variants (which give stat boosts!). They can be found in the various vendomats. This mod also gives ClothingRevamp's full control over the state of your clothing by selecting it from the inventory once it is equipped. You can go no shirt (like in vanilla), no shorts, shirt open, shorts down, etc. at any time, and the proper exposure effects will be included. Also, clothing items which share textures - like 'sporty' items - have been given their own appearance (e.g. stripes), to better distinguish them. No LLM usage.\n\nNote: due to changes in how clothing items are displayed, this won't work with old save files using MoreUniformsv7 - item IDs and scene files won't match up. You'll need to start a new save.\n\nChangelog v1.1:\n- Not sure if I covered all clothing items in all states of undress at all damage levels, so please report any bugs!\n- found whoever was stealing all the pant legs (put textures in the right place, yippee!)\n- known issue: cowprint textures might vanish when in heavily damaged state\n- known issue: I forgot the color stripes on the lower legs AGAIN aaaaaaaaaaaa",
-		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/BBMoreUniforms.png",
-		"author": "Anon, bringlebangul",
-		"categories": ["Items"],
-		"modversion": "1.1",
-		"gameversion": "0.4.*",
-		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BBMoreUniforms.zip"
-	},
-	{
 		"id": "keerifox_SneakUpTease",
 		"name": "SneakUpTease",
 		"description": "Adds an alternate interaction upon meeting a guard, engineer or a nurse in an off-limits cell. In this diverging outcome, the trespassing inmate is not immediately detected, and is presented with an opportunity to sneak up on staff. Occasionally, while exploring the space prison, you may also find yourself on the receiving end of this encounter.\n\n[color=#E1FFCC]<update highlights>[/color]\nv0.4.0\n- Caught pawns can now attempt a role reversal! These include multiple scenarios for both successful and failed outcomes: 4 short ones, 4 medium and 1 minigame. It took me a month to put together, but even if you manage to experience everything within a few minutes, I hope it'll liven up the sandbox character interactions at least a little bit!\n- Descriptions of enticement received much more flavor, they're almost like strawberry now..\n- Impatient begging now results in full submission.\n\nv0.3.5\n- Pawns now have things to say to each other while fucking~\n- Ability to apply lube at the start.\n[color=#E1FFCC]</>[/color]\n\n- Wearing loud restraints increases the detection rate. On the other paw, wearing staff uniform may trick pawns that have low perception.\n\n- Explicit interactions require successfully enticing the creature into submission. Failing that, available options are limited to playful teasing (which is valid).\n\n- You may edit the files to sidestep consent play, it's fiction and I'm not here to police it. Do note that it's a core mechanic and an intended way to experience the mod.\n\n- There are some branching paths as well as modular dialogues, with the hope to keep each encounter a little more distinct and tailored to some of the character attributes.\n\nCompatibility\n`/Game/InteractionSystem/Interactions/CaughtOffLimits.gd` is overridden to allow a detour into the alternate interaction, and to include two methods to compute its chances. Any other file is a new addition and shouldn't cause conflicts as long as the filenames are unique.\n\n[color=#CCE4FF]source code[/color] – [url=https://git.frisk.space/keerifox/BDCC-SneakUpTease]git.frisk.space[/url] [color=#B9B9B9]or[/color] [url=https://github.com/keerifox/BDCC-SneakUpTease]github[/url]\n[color=#FFCCEA]personal website[/color] – [url=https://keeri.place]keeri.place[/url] [color=#FFCCEA]<3[/color]",
@@ -3152,6 +3142,16 @@
 		"reqs": ["winters_core_module", "rodent_utils"],
 		"delete": ["WintersExpandedAnalWombsV","WintersNPCAnalWombV","NPCAnalWomb"],
 		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/WintersExpandedAnalWombsV1.0.zip"
+	},
+	{
+		"name": "BBMoreUniforms",
+		"description": "Author:Anon (original items & art), bringlebangul\nDependency:None\nReplaces:MoreUniformsv7, ClothingRevamp\n\nDescription:\nThis mod ports MoreUniforms_v7 by Anon to game version 0.4.1, while also including some of the functions of the now-deprecated ClothingRevamp. MoreUniforms adds several BDSM harneses, some cow-print underwear, and three new inmate uniform variants (which give stat boosts!). They can be found in the various vendomats. This mod also gives ClothingRevamp's full control over the state of your clothing by selecting it from the inventory once it is equipped. You can go no shirt (like in vanilla), no shorts, shirt open, shorts down, etc. at any time, and the proper exposure effects will be included. Also, clothing items which share textures - like 'sporty' items - have been given their own appearance (e.g. stripes), to better distinguish them. No LLM usage.\n\nNote: due to changes in how clothing items are displayed, this won't work with old save files using MoreUniformsv7 - item IDs and scene files won't match up. You'll need to start a new save.\n\nChangelog v1.11:\n-- Not sure if I covered all clothing items in all states of undress at all damage levels, so please report any bugs!\n-- fixed a typo (\"inmage\")\n-- fixed the color stripe on the lower legs\n-- Made the shorts toggle work like the shirt toggle in vanilla",
+		"preview": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/previews/BBMoreUniforms.png",
+		"author": "Anon, bringlebangul",
+		"categories": ["Items"],
+		"modversion": "1.11",
+		"gameversion": "0.4.*",
+		"download": "https://raw.githubusercontent.com/Alexofp/BDCCMods/main/mods/BBMoreUniforms.zip"
 	}
 	]
 }
