@@ -1,6 +1,6 @@
 name: Report Undisclosed AI usage
 title: "[Undisclosed AI]: "
-description: Submitting request to mark mod/datapack as having undisclosed usage of AI. Anything that is text, code, and/or iamges
+description: Submitting request to mark mod/datapack as having undisclosed usage of AI or breaks restriction.md. Anything that is text, code, and/or images
 projects: []
 assignees: alexofp, CanInBad
 body:
@@ -26,8 +26,8 @@ body:
   - type: textarea
     id: textarea-2
     attributes:
-      label: What make you think it contains usage of AI
-      description: Show evidences or describe how it is AI
+      label: What make you think it contains usage of AI/violation of restriction.md
+      description: Show evidences or describe how it is AI or how it breaks restriction.md
       value: None.
     validations:
       required: true
